@@ -1,0 +1,9 @@
+{
+  "name": "FoodReview BD",
+  "short_name": "FoodReview BD",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffaf5",
+  "theme_color": "#f47716",
+  "icons": []
+}
